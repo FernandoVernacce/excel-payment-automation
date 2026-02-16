@@ -1,52 +1,32 @@
 # 📊 Excel Payment Status Automation
 
-## 📌 Overview
+## 🧠 Project Overview
 
-This project automates the analysis of payment status in Excel spreadsheets using Python and openpyxl.
+This project automates the analysis of payment statuses stored in Excel spreadsheets using Python and the `openpyxl` library.
 
-It reads customer data, counts paid and pending entries, and generates a summary report.
-
----
-
-## 🛠 Technologies Used
-
-- Python
-- openpyxl
-- Exception Handling
-- Data Validation
-
----
-
-## ⚙️ How It Works
-
-- Reads an Excel file
-- Iterates through rows
-- Identifies payment status
+It reads customer data and:
+- Counts the number of "Paid" and "Pending" statuses
 - Ignores empty rows
-- Displays a final summary
+- Displays a terminal summary
+- Handles errors safely
+
+This simulates real-world automation used in RPA (Robotic Process Automation) scenarios.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Python     | Main programming language |
+| openpyxl   | Read and manipulate Excel files |
+| Git/GitHub | Version control and hosting |
 
 ---
 
 ## 🚀 How to Run
 
-1. Install dependencies:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/FernandoVernacce/excel-payment-automation.git
 
-pip install -r requirements.txt
-
-2. Run the script:
-
-python main.py
-
-
----
-
-## 📈 Future Improvements
-
-- Generate summary Excel report
-- Create graphical dashboard
-- Email automation integration
-- Convert into full RPA workflow
-
----
-
-Developed by Fernando Vernacce
